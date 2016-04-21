@@ -16,6 +16,6 @@ ou, plus succinctement :
 > Middleware are PHP callables that accept a request and response object, and do something with it.
 
 Ces _middlewares_ sont ajoutés sous forme d'une chaîne (_Middleware Pipeline_) qui comprend :
-- **en début de chaîne**, avec une forte priorité, les _helpers_, les _middlewares_ d'authentification... qu'ils soient présents de manière permanente ou inclus seulement pour certaines routes.
+- **en début de chaîne**, avec une forte priorité, les _filtres_, préprocesseurs, _middlewares_ d'authentification... qu'ils soient présents de manière permanente ou inclus seulement pour certaines routes.
 - **en milieu de chaîne**, les middlewares internes dont la présence est obligatoire tels que `ApplicationFactory::ROUTING_MIDDLEWARE` et `ApplicationFactory::DISPATCH_MIDDLEWARE`
 - **enfin** les _middlewares_ de moindre priorité, et notamment les gestionnaires d'erreurs
