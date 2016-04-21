@@ -4,10 +4,10 @@
   2. middleware
 2. Composants clés
   1. Introduction
-  2. le _router_
-  3. le _container_
-  4. le moteur de templates
-  5. le gestionnaire d'erreurs
+  2. _Router_
+  3. _Container_
+  4. Moteur de templates
+  5. Gestionnaire d'erreurs
 3. [[Arborescence d'un projet|Arborescence]]
 
 ## Ressources
