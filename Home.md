@@ -2,7 +2,7 @@
 1. [[Concepts généraux|Concepts généraux]]
   1. PSR-7
   2. middleware
-2. Composants clés
+2. [[Composants clés|Composants clés]]
   1. Introduction
   2. _Router_
   3. _Container_
