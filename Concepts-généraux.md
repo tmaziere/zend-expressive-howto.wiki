@@ -1,5 +1,5 @@
 # PSR-7
-PSR-7 est une recommandation récente du [PHP-FIG](http://www.php-fig.org/psr/psr-7/)  qui décrit une interface commune pour représenter les **messages HTTP** :
+PSR-7 est une recommandation du [PHP-FIG](http://www.php-fig.org/psr/psr-7/)  qui décrit une interface commune pour représenter les **messages HTTP** :
 - les requêtes (_request_) reçues par le serveur web
 - les réponses (_response_) générées par le code en retour
 
