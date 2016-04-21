@@ -19,3 +19,16 @@ Ces _middlewares_ sont ajoutés sous forme d'une chaîne (_Middleware Pipeline_)
 - **en début de chaîne**, avec une forte priorité, les filtres, préprocesseurs, _middlewares_ d'authentification... qu'ils soient présents de manière permanente ou inclus seulement pour certaines routes.
 - **en milieu de chaîne**, les middlewares internes dont la présence est obligatoire tels que `ApplicationFactory::ROUTING_MIDDLEWARE` et `ApplicationFactory::DISPATCH_MIDDLEWARE`
 - **enfin** les _middlewares_ de moindre priorité, et notamment les gestionnaires d'erreurs
+
+La classe `HelloWorld` suivante est un _middleware_ minimal :
+```php
+class HelloWorld
+{
+    public function __invoke($req, $res, $next)
+    {
+        $res->write('Hello, world!');
+        return $res;
+    }
+}
+```
+
