@@ -20,7 +20,7 @@ Ces _middlewares_ sont ajoutés sous forme d'une chaîne (_Middleware Pipeline_)
 - **en milieu de chaîne**, les middlewares internes dont la présence est obligatoire tels que `ApplicationFactory::ROUTING_MIDDLEWARE` et `ApplicationFactory::DISPATCH_MIDDLEWARE`
 - **enfin** les _middlewares_ de moindre priorité, et notamment les gestionnaires d'erreurs
 
-La classe `HelloWorld` suivante est un _middleware_ minimal :
+La classe `HelloWorld` suivante est un _middleware_ minimal qui ajoute du texte au corps de la _response_ `$res` :
 ```php
 class HelloWorld
 {
