@@ -9,5 +9,7 @@ Jusqu'ici, chaque framework implémentait sa propre abstraction de ces messages 
 Un _middleware_ est une portion de code de type `callable`, typiquement une classe ou une fonction, capable de prendre en charge une _request_, d'effectuer des actions basées sur cette dernière, de compléter un objet _response_ et de le passer au _middleware_ suivant.
 D'après la documentation de _zend-stratigility_, le composant sur lequel se base _Expressive_ pour supporter cette approche :
 > Middleware is code that exists between the request and response, and which can take the incoming request, perform actions based on it, and either complete the response or pass delegation on to the next middleware in the queue.
+
 ou, plus succinctement :
+
 > Middleware are PHP callables that accept a request and response object, and do something with it.
